@@ -1,0 +1,249 @@
+DANIEL PUBLIC LICENSE
+Version 3.0 (DPL-3.0)
+
+PREAMBLE
+
+This License grants broad permission to use, study, modify, and distribute
+software and other works covered by its terms, including for commercial
+purposes. When a covered work or a modified version is distributed, the
+recipient must receive the corresponding source code and the work must remain
+available under this License. These requirements are intended to preserve the
+freedoms granted here for downstream recipients.
+
+The terms in Sections 1 through 17 are operative. Headings are provided for
+convenience and do not alter the terms.
+
+1. DEFINITIONS
+
+1.1 "License" means the Daniel Public License, Version 3.0.
+
+1.2 "Licensor" means a copyright holder, or an agent authorized by a copyright
+holder, that applies this License to a Work.
+
+1.3 "You" means any individual or legal entity exercising rights under this
+License.
+
+1.4 "Work" means copyrightable software, documentation, artwork, or other
+material that a Licensor identifies as being offered under this License.
+
+1.5 "Source Code" means the preferred form of a Work for making modifications
+to it, including source files, scripts, and editable design files.
+
+1.6 "Object Code" means any form of a Work other than Source Code, including
+compiled, generated, or otherwise transformed forms.
+
+1.7 "Modification" means a change to or adaptation of a Work that is protected
+by copyright. Merely running or referring to a Work is not a Modification.
+
+1.8 "Modified Work" means a Work that has been modified, or a work based on a
+Work, where the resulting material is protected by copyright.
+
+1.9 "Corresponding Source" means the Source Code and the scripts and other
+materials needed to build, install, run, and modify the relevant Work or
+Modified Work. It excludes system libraries and general-purpose tools that are
+used without modification and are not part of the Work.
+
+1.10 "Contributor" means a person who owns or is authorized to license rights
+in a contribution intentionally submitted for inclusion in a Work and accepted
+by the project.
+
+1.11 "Notice" means an applicable copyright, license, attribution, or patent
+notice supplied with a Work.
+
+1.12 "Convey" means to distribute or otherwise provide a copy of a Work to
+another person. Mere interaction with a Work over a network, without transfer
+of a copy, is not Conveyance.
+
+2. COPYRIGHT PERMISSION
+
+Subject to this License, each Licensor grants You a worldwide, perpetual,
+non-exclusive, royalty-free copyright license to use, run, reproduce, modify,
+prepare Modified Works of, display, perform, and Convey the Work in Source Code
+or Object Code form, for any purpose, including commercial purposes. You may
+sublicense the rights granted under this Section only as part of Conveying a
+Work in accordance with this License.
+
+The grant is irrevocable except as provided in Section 12. No fee or royalty
+is due to a Licensor solely because You exercise these rights.
+
+3. PATENT PERMISSION
+
+Each Contributor grants You a worldwide, perpetual, non-exclusive,
+royalty-free license under patent claims that the Contributor owns or controls
+to make, have made, use, offer for sale, sell, import, and otherwise Convey the
+Work. This grant covers only claims necessarily infringed by the Contributor's
+contribution, alone or in combination with the Work to which it was submitted.
+
+If You initiate patent litigation alleging that the Work or a contribution
+incorporated in it infringes a patent, the patent licenses granted to You under
+this Section for that Work terminate on the date the litigation is filed. This
+termination does not, by itself, terminate copyright permissions. No patent
+rights beyond those expressly granted in this Section are provided.
+
+4. DISTRIBUTION OF SOURCE CODE
+
+You may Convey the Work or a Modified Work in Source Code form if You:
+
+(a) provide each recipient with a copy of this License or a durable, accessible
+    means of obtaining its complete text;
+(b) retain applicable Notices in the portions of the Work You Convey;
+(c) clearly identify material changes You made and provide a relevant date; and
+(d) license the Work or Modified Work, as a whole, under this License.
+
+A Modified Work must be licensed under this License to the extent it is based
+on or incorporates a Work covered by this License. This requirement does not
+apply to a separate and independent work that is merely aggregated with the
+Work on the same storage medium or distribution channel. You may apply
+additional terms to Your own contributions only if those terms do not limit the
+rights granted by this License in the Work or Modified Work as a whole.
+
+5. DISTRIBUTION OF OBJECT CODE
+
+You may Convey the Work or a Modified Work in Object Code form only if You
+also comply with Section 4 and provide the Corresponding Source to each
+recipient. You may provide the Corresponding Source through the same medium or
+through a durable, publicly accessible network location identified with the
+Object Code. You may charge a reasonable fee for the physical act of providing
+a copy, but may not charge a royalty for exercising rights granted by this
+License.
+
+The Corresponding Source must be in a format that can be read and modified
+using publicly documented tools and must not require a special password or key
+to access, unpack, read, or copy it. If You Convey Object Code as part of a
+product or device, You must also provide the instructions or information under
+Your control that a recipient reasonably needs to install and run a modified
+version of the Work on that product or device. This requirement does not
+obligate You to provide unrelated private repositories, credentials, accounts,
+or materials that are not part of the Corresponding Source.
+
+You may not impose additional legal or technical restrictions that prevent a
+recipient from exercising the rights granted by this License in the Work or
+Modified Work.
+
+6. THIRD-PARTY MATERIAL
+
+This License applies only to material that the Licensor has authority to
+license. It does not change the copyright or license terms of third-party
+material, and it does not grant rights the Licensor does not hold. You are
+responsible for obtaining permissions and meeting obligations that apply to
+third-party material You include or Convey.
+
+Changing the programming language, format, name, or presentation of third-party
+material does not, by itself, transfer its copyright or remove its existing
+license terms. Nothing in this Section prohibits lawful independent
+implementation that does not copy protected material.
+
+7. CONTRIBUTIONS
+
+Unless a Contributor states different terms in writing before submission, a
+contribution intentionally submitted through the project's designated channel
+for inclusion in a Work and accepted by the project is offered under this
+License. The Contributor represents that they have authority to make that
+offer.
+
+A suggestion, feature request, issue report, or other communication that does
+not include copyrightable material is not a contribution under this Section.
+Receipt of a private or confidential communication does not make it a licensed
+contribution.
+
+8. NO DUTY TO IMPLEMENT OR RESPOND
+
+This License does not require a Licensor, Contributor, maintainer, or other
+person to implement, consider, estimate, approve, or respond to a proposed
+feature, change, or support request.
+
+9. NO SUPPORT OBLIGATION
+
+This License does not require maintenance, updates, security patches, hosting,
+warranty service, compatibility assistance, installation support, or any
+particular response time. Any such service may be offered under a separate
+agreement. A separate agreement binds only the parties to it.
+
+10. TRADEMARKS AND ENDORSEMENT
+
+This License does not grant rights to a trade name, trademark, logo, domain
+name, or other brand identity. You may make accurate statements identifying the
+Work and its origin, as permitted by applicable law. You may not imply that a
+Licensor or Contributor endorses Your version unless that party has separately
+agreed in writing.
+
+11. OWNERSHIP
+
+This License grants permissions; it does not transfer ownership of a Work.
+Creating or Conveying a Modified Work does not transfer ownership of pre-existing
+material or third-party components. Each party retains ownership of the
+copyrights and other rights it held before the grant, subject to the permissions
+expressly provided in this License.
+
+12. TERMINATION AND CURE
+
+If You materially violate Section 4, 5, or 10, an affected Licensor may send You
+written notice describing the violation and a reasonable method to cure it. You
+have sixty-seven (67) calendar days from receipt of the notice to cure the
+violation. If You cure it within that period, the permissions granted to You
+continue without interruption. If You do not, the affected Licensor may
+terminate the copyright permissions it granted to You by giving You further
+written notice.
+
+Termination does not affect permissions previously granted to recipients who
+remain in compliance with this License, nor does it transfer ownership of Your
+original contributions. The affected Licensor may reinstate terminated
+permissions in writing. Patent-license termination is governed by Section 3.
+
+13. DISCLAIMER OF WARRANTY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE WORK IS PROVIDED "AS IS"
+AND "AS AVAILABLE," WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, WHETHER
+EXPRESS, IMPLIED, OR STATUTORY. THIS INCLUDES, WITHOUT LIMITATION, WARRANTIES
+OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND
+NON-INFRINGEMENT. NOTHING IN THIS LICENSE EXCLUDES A RIGHT OR REMEDY THAT
+APPLICABLE LAW DOES NOT PERMIT TO BE EXCLUDED.
+
+14. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, NO LICENSOR OR CONTRIBUTOR
+IS LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR
+PUNITIVE DAMAGES ARISING OUT OF THE WORK OR THIS LICENSE, OR FOR LOST PROFITS,
+LOST DATA, BUSINESS INTERRUPTION, OR THE COST OF REPLACEMENT GOODS OR SERVICES,
+UNDER ANY THEORY OF LIABILITY, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
+DAMAGE. THIS LIMITATION DOES NOT APPLY TO LIABILITY THAT CANNOT LAWFULLY BE
+LIMITED.
+
+15. EQUAL PERMISSION
+
+The permissions granted by this License are available to all persons and for
+all fields of endeavor. No person is required to use the Work for a particular
+purpose, or to choose a particular product, platform, architecture, or
+operating system.
+
+16. INTERPRETATION AND SEVERABILITY
+
+This License is interpreted according to its terms and applicable law. If any
+provision is held unenforceable, the remaining provisions continue to apply to
+the extent permitted by law. No provision may be interpreted to narrow the
+express permissions granted in Sections 2 through 5 or to create an obligation
+that is not stated in this License.
+
+A Licensor may waive a requirement only by an express written waiver. A new
+version of this License does not alter permissions already granted under an
+earlier version. This License does not select an exclusive court, forum, or
+governing jurisdiction.
+
+17. APPLICATION AND VERSIONS
+
+A copyright holder may apply DPL-3.0 to a Work by including this License or a
+notice that identifies the Work, states that it is offered under the Daniel
+Public License, Version 3.0, and provides a location where the complete text is
+readily available. A later version of the Daniel Public License does not
+automatically replace DPL-3.0 for an existing Work unless the applicable
+Licensor expressly grants that option.
+
+DPL-3.0 is a custom license. It is not the GNU General Public License, the MIT
+License, or an OSI-approved license. No SPDX identifier is asserted.
+
+APPLICATION NOTICE
+
+Copyright (c) [YEAR] [COPYRIGHT HOLDER]
+
+This Work is offered under the Daniel Public License, Version 3.0 (DPL-3.0),
+except where otherwise identified. See LICENSE for the complete terms.
