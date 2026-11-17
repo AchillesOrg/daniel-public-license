@@ -9,14 +9,17 @@ receive the corresponding source under the same license.
 When You distribute a covered Work or a Modified Work, You must preserve
 applicable notices, identify material changes, license the covered work under
 DPL-3.0, and provide its Corresponding Source. These obligations apply to
-copies distributed in source or object-code form. Private modifications and
-network use that does not transfer a copy do not, by themselves, require source
-distribution.
+copies distributed in source or object-code form. Section 5A also requires
+Corresponding Source for modified versions made available for network use. A
+private modification that is neither conveyed nor made available for network
+use does not, by itself, require source publication.
 
 The license also includes a limited contributor patent grant, trademark and
 endorsement limits, a cure period for certain violations, and warranty and
-liability disclaimers. Read the full [LICENSE](LICENSE) for the operative
-terms; this summary is not part of the license and does not replace it.
+liability disclaimers. It requires source availability for modified versions
+distributed to others and modified versions provided for network use. Read the
+full [LICENSE](LICENSE) for the operative terms; this summary is not part of
+the license and does not replace it.
 
 ## Applying DPL-3.0
 
