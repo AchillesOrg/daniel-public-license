@@ -35,8 +35,12 @@ compiled, generated, or otherwise transformed forms.
 1.7 "Modification" means a change to or adaptation of a Work that is protected
 by copyright. Merely running or referring to a Work is not a Modification.
 
-1.8 "Modified Work" means a Work that has been modified, or a work based on a
-Work, where the resulting material is protected by copyright.
+1.8 "Modified Work" means a Work that has been modified, or a work based on
+or combined with a Work, where the resulting material is protected by copyright.
+A combination or linked program that incorporates the Work as an integrated
+component is a Modified Work. Mere aggregation of separate and independent
+works on the same storage medium or distribution channel is not a Modified
+Work.
 
 1.9 "Corresponding Source" means the Source Code and the scripts and other
 materials needed to build, install, run, and modify the relevant Work or
@@ -90,12 +94,13 @@ You may Convey the Work or a Modified Work in Source Code form if You:
 (c) clearly identify material changes You made and provide a relevant date; and
 (d) license the Work or Modified Work, as a whole, under this License.
 
-A Modified Work must be licensed under this License to the extent it is based
-on or incorporates a Work covered by this License. This requirement does not
-apply to a separate and independent work that is merely aggregated with the
-Work on the same storage medium or distribution channel. You may apply
-additional terms to Your own contributions only if those terms do not limit the
-rights granted by this License in the Work or Modified Work as a whole.
+If You combine or link the Work with other material as one integrated
+program or work, You must license the resulting Modified Work as a whole under
+this License. This does not apply to separate and independent works that are
+merely aggregated with the Work on the same storage medium or distribution
+channel. You may apply additional terms to Your own contributions only if those
+terms do not limit the rights granted by this License in the Work or Modified
+Work as a whole.
 
 5. DISTRIBUTION OF OBJECT CODE
 
@@ -116,9 +121,31 @@ version of the Work on that product or device. This requirement does not
 obligate You to provide unrelated private repositories, credentials, accounts,
 or materials that are not part of the Corresponding Source.
 
+If You provide the Corresponding Source through a network location, that
+location must provide free access to the corresponding version for at least
+three years after Your last Conveyance of that version, or for as long as You
+offer support or spare parts for that version, whichever period is longer.
+You must identify the version of the Corresponding Source that corresponds to
+the Object Code.
+
 You may not impose additional legal or technical restrictions that prevent a
 recipient from exercising the rights granted by this License in the Work or
 Modified Work.
+
+5A. NETWORK USE
+
+If You modify a Work and make the resulting Modified Work available for
+interaction or use by users through a computer network, You must prominently
+offer each such user, without charge, access to the Corresponding Source of
+that Modified Work. The offer must provide a practical means to obtain the
+Corresponding Source over the network and must identify the version made
+available. You must keep that source available for as long as You make the
+Modified Work available for network interaction or use.
+
+This Section applies only to a Modified Work. It does not require You to
+publish changes to an unmodified Work, or to disclose source code for a
+separate and independent work that is not part of the Modified Work. The
+requirements of Sections 4 and 5 continue to apply whenever You Convey a copy.
 
 6. THIRD-PARTY MATERIAL
 
@@ -135,11 +162,14 @@ implementation that does not copy protected material.
 
 7. CONTRIBUTIONS
 
-Unless a Contributor states different terms in writing before submission, a
-contribution intentionally submitted through the project's designated channel
-for inclusion in a Work and accepted by the project is offered under this
-License. The Contributor represents that they have authority to make that
-offer.
+Unless a Contributor states different terms in writing before
+acceptance, a contribution intentionally submitted through the project's
+designated contribution channel for inclusion in a Work is offered under this
+License when a maintainer with authority to accept contributions records its
+acceptance in writing or merges it into the project's designated repository
+branch. A submission is not accepted solely because it was received, discussed,
+or reviewed. The Contributor represents that they have authority to offer the
+contribution under this License.
 
 A suggestion, feature request, issue report, or other communication that does
 not include copyrightable material is not a contribution under this Section.
